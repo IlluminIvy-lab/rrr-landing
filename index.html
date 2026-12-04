@@ -7,6 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#2f4a3e">
 <style>
   :root {
     --forest: #2f4a3e;
@@ -88,14 +93,8 @@
   .mark-badge {
     width: 32px;
     height: 32px;
-    border: 1.5px solid var(--ochre);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Fraunces', serif;
-    font-size: 13px;
-    color: var(--ochre-light);
+    border-radius: 8px;
+    display: block;
     flex-shrink: 0;
   }
 
@@ -572,7 +571,7 @@
 <header>
   <div class="wrap">
     <a class="mark" href="#top" aria-label="RealReentryRegister — back to top">
-      <span class="mark-badge" aria-hidden="true">RR</span>
+      <img class="mark-badge" src="/icon.svg" alt="" aria-hidden="true" width="32" height="32">
       <span class="wordmark">RealReentryRegister</span>
     </a>
     <a href="https://rrr-engine.onrender.com/" class="btn btn-primary btn-header" target="_blank" rel="noopener">Open the Planning Tool</a>
@@ -584,7 +583,7 @@
 <section class="hero">
   <div class="wrap">
     <h1>Here's what you're actually walking into.</h1>
-    <p class="subline">Let's make a plan that works with what's true.</p>
+    <p class="subline">Make a plan that works with what's true.</p>
     <p class="intro">RealReentryRegister exists because reentry is fragmented — people leave with no map, and the organizations that could help operate in isolation from each other. RRR builds the map, one real function at a time.</p>
 
     <div class="cta-row">
@@ -680,7 +679,7 @@
     <div class="tool-band">
       <div class="eyebrow">The Planning Tool</div>
       <h2>Turn what you did inside into a plan someone outside can read.</h2>
-      <p>The RRR planning tool translates institutional work and responsibility into civilian job language, builds a resume and application package, tracks where you've applied, and maps out what to do first, next, and after that — all in one place, free, no account required.</p>
+      <p>The RRR planning tool is a place to build an actual plan, not just keep a record of steps already taken. It translates institutional work and responsibility into civilian job language, builds a resume and application package, tracks where you've applied, and maps out what to do first, next, and after that — all in one place. It is free, and there is no account: work is saved in a profile protected by an access code and a PIN, and the same code and PIN open that profile on another device.</p>
       <a href="https://rrr-engine.onrender.com/" class="btn btn-primary" target="_blank" rel="noopener">Open the Planning Tool</a>
 
       <div class="modes">
@@ -689,35 +688,35 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0bc78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13"/><path d="M13 4l4 4-4 4"/><path d="M20 16H7"/><path d="M11 12l-4 4 4 4"/></svg>
           </span>
           <h3>Capability Translator</h3>
-          <p>Puts what you did inside into plain job language employers outside already understand.</p>
+          <p>Takes the work you did inside and restates it the way employers write it.</p>
         </article>
         <article class="mode">
           <span class="mode-icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0bc78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7"/><path d="M8.5 16.5h4.5"/></svg>
           </span>
-          <h3>Resume and Cover Letter Builder</h3>
-          <p>Turns that language into a resume and cover letter you can send out the same day.</p>
+          <h3>Complete Resume &amp; Cover Letter Builder</h3>
+          <p>Builds a finished resume and cover letter you can send to employers.</p>
         </article>
         <article class="mode">
           <span class="mode-icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0bc78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9 10.5h6"/><path d="M9 15h4"/></svg>
           </span>
-          <h3>Application Tracker</h3>
-          <p>Keeps one simple list of where you applied, what you sent, and what is next.</p>
+          <h3>Job Application Tracker</h3>
+          <p>Keeps every job you are pursuing in one list, so you always know your next step.</p>
         </article>
         <article class="mode">
           <span class="mode-icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0bc78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="5" rx="1.2"/><path d="M12 7v5"/><path d="M5.5 12h13"/><path d="M5.5 12v4"/><path d="M18.5 12v4"/><rect x="3" y="16" width="5" height="5" rx="1.2"/><rect x="16" y="16" width="5" height="5" rx="1.2"/></svg>
           </span>
           <h3>Decision Tree</h3>
-          <p>Walks you through what to do first, next, and after that, based on your situation.</p>
+          <p>Answers one question at a time and walks you through your first days home, through Day 90 and Month 6.</p>
         </article>
         <article class="mode">
           <span class="mode-icon" aria-hidden="true">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0bc78" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 0 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
           </span>
           <h3>Georgia Resource Vault</h3>
-          <p>Collects the Georgia programs, offices, and contacts worth calling in one place.</p>
+          <p>A directory of verified Georgia agencies and intake channels, all in one place.</p>
         </article>
       </div>
     </div>
@@ -783,7 +782,7 @@
 
 <footer id="contact">
   <div class="wrap">
-    <div class="foot-tagline">Make the system visible. <em>Make the path clearer.</em></div>
+    <div class="foot-tagline">Reentry... <em>REALLY!</em></div>
     <div class="foot-line">Second chances require systems, not just goodwill.</div>
     <div class="foot-meta">
       <span>RealReentryRegister — Georgia</span>
